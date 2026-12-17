@@ -19,7 +19,7 @@
 ---
 
 > [!IMPORTANT]
-> The game is **not included**. You need **your own copy** of Yakuza 2 for the PS2 (USA, `SLUS-21348`) as a disc
+> The game is **not included**. You need **your own copy** of Yakuza 2 for the PS2 (USA, `SLUS-21769`) as a disc
 > image (`.iso`).
 
 ## What is this?
